@@ -5,21 +5,26 @@
   --primary-color: #0f1b4c;
   --sub-color: #687690;
 }
+
 html {
   font-size: 62.5%;
 }
+
 body {
   font-size: 1.6rem; /* common: phần dùng chung */
-  font-family: "Poppin", "san-serif";
+  font-family: "Poppins", sans-serif;
 }
+
 .content {
   width: 1110px;
   max-width: calc(100% - 48px);
   margin-inline: auto;
 }
+
 a {
   text-decoration: none;
 }
+
 .btn {
   display: inline-block;
   min-width: 98px;
@@ -137,12 +142,25 @@ figure .hero-img {
 }
 
 .clients .images {
-  margin-top: 96px;
+  margin-top: 70px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
+.clients .images a{
+  display: flex;
+  align-items: center;
+  height: 90px;
+  padding: 0 42px;
+  /* background-color: orange; */
+  border-radius: 12px;
+}
+
+.clients .images a:hover{
+  box-shadow: 0 10px 20px rgba(0,0 ,0 ,0.1);
+
+}
 /* guides */
 .guides {
   padding: 93px 0 79px;
@@ -459,12 +477,12 @@ ul.list-guides {
   width: 671px;
   max-width: 100%;
 }
-.infor .sub-title {
+.subscript .infor .sub-title {
   font-weight: 600;
   font-size: 3.5rem;
   color: #fff;
 }
-.infor .desc {
+.subscript .infor .desc {
   font-weight: 400;
   font-size: 1.6rem;
   line-height: 1.88;
