@@ -1,0 +1,43 @@
+html: giữa các phần tử, các dấu cách, hay dấu xuống dòng ( trong editor) thì khi hiển thị ra html sẽ là 1 dấu cách
+ol ( reversed , type , start )
+------------------------------------------------------------------------
+<a>
+1.href 
+href || href = "" : load lại trang (= f5)
+href = "#"        : di chuyển lên đầu trang
+href = tel:sdt
+href = mailto:example@gmail.com?cc=[email]&bcc=[email]&subject=[content]&body=[content]
+2. target
+_self (default): mở link ở trang hiện tại
+_blank : mở link trong tab mới
+------------------------------------------------------------------------
+<figure>: đánh dấu tài liệu ( ảnh, biểu đồ, ....), dùng để bọc ngoài thẻ img
+<figcaption>: dùng để chú thích hình ảnh ( luôn đặt trong <figure>, trước hoặc sau <img> )
+
+-----------------------------------------------------------------------
+inline:
+- ko bắt đầu ở dòng mới
+- các kích thước liên quan đến chiều dọc (block) có thể set nhưng ko được hiển thị ra (ko gây ảnh hưởng đến bố cục, các phần tử khác), nếu set background sẽ rõ, gây ra hiện tượng overlap. 
+- width = content (take up as much as necessary)
+block: 
+- bắt đầu ở dòng mới
+- width chiếm hết width thẻ cha, height = content
+inline - block
+- ko bắt đầu ở dòng mới
+- có thể set các thuộc tính kích thước
+
+
+-----------------------------------------------------------------------
+display | opacity | visibility 
+display: ẩn phẩn tử, ko chiếm ko gian, ko tương tác, ko thừa kế, ko thể hiển thị lại phần tử con.
+opacity: ẩn phần tử, chiếm ko gian, có tương tác, ko thừa kế, ko thể hiển thị lại phần tử con 
+visibility: ẩn phẩn tử, chiếm ko gian, ko tương tác, thừa kế, phần tử con có thể hiển thị lại
+
+Thuộc tính	display	opacity	visibility
+Chiếm không gian	❌	✅	✅
+Tương tác	❌	✅	❌
+Ẩn phần tử con	✅	✅	✅
+Thừa kế	❌	❌	✅
+Hiển thị phần tử con	❌	❌	✅
+Hỗ trợ animation	❌	✅	✅
+

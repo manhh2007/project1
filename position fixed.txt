@@ -1,0 +1,9 @@
+position: fixed
+- ko dùng width height mà dùng top, bottom, right, left để định vị kích thước
+inset: 0 (top right bottom left: 0)
+* các  thẻ có position khác static(mặc định) sẽ luôn nằm đè lên thẻ ko set position 
+pseudo-element: 
+first-line, first-letter
+: chỉ hoạt động với block /inline - block
+::selection: thay đổi bg, color khi thực hiện thao tác chọn (bôi đen)
+::marker: hoạt động với các thẻ có tính chất list

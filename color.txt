@@ -1,0 +1,32 @@
+13/12/26
+variable 
+variable scope
+variable:
+in css
+:root{
+--primary-color: black;
+--sub-color: blue;
+}
+.box1{
+background-color: var(--primary-color, var(--sub-color));
+// nếu muốn thay đổi giá trị của primary color ở riêng box 1 có thể định nghĩa lại ở đây
+--primary-color: red;	
+}
+
+16/12/2026
+flex-direction: quy định trục main ( mặc định là row )
+flex-flow: flex-direction + flex wrap
+flex - basis: quy định kích thước của main size (ưu tiên hơn width và height)
+	      auto thì sẽ lấy width / height ( nếu flex-direction là row / column) nếu w/h ko set thì sẽ fit độ dài content.
+	      0 thì item sẽ bị co lại hết mức có thể ( bằng từ dài nhất trong đoạn vd item / one)
+	      % theo containing block
+
+flex - grow: tính phần kích thước thừa theo trục main chia cho các phần tử còn lại, theo tỉ lệ 
+For example, if four 100px flex items are in a 700px container and the flex items have flex-grow factors of 0, 1, 2, and 3, respectively, the total main size of the four items is 400px, meaning there is 300px of positive free space to be distributed. The sum of the four grow factors (0 + 1 + 2 + 3 = 6) is equal to six. Therefore, each grow factor is equal to 50px (300px / 6). Each flex item is given 50px of free space multiplied by its flex-grow factor — so 0, 50px, 100px, and 150px respectively. The total flex item sizes become 100px, 150px, 200px, and 250px, respectively.
+
+flex - shrink ( chỉ hoạt động khi flex - wrap là no wrap )
+
+22/12: 
+MARGIN COLLAPSE:
+	1) khi thẻ cha và thẻ con margin cùng chiều ( margin top với thẻ con nhất và bottom với thẻ con cuối nhất )
+	2) 2 phần tử margin ngược chiều
