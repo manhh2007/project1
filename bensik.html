@@ -5,37 +5,46 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>F8</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="./assets/reset.css" />
     <link rel="stylesheet" href="./assets/fonts/poppins.css" />
     <link rel="stylesheet" href="./assets/base.css" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon_io/>
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon_io/favicon-16x16.png">
+  <link rel="manifest" href="./assets/favicon_io/site.webmanifest">
   </head>
   <body>
-    <main>
-      <!-- Header -->
-      <header class="header">
+
+      <header class="fixed-header">
         <div class="content">
           <div class="navbar">
             <!-- logo -->
-            <img src="./assets/img/bensik.svg" alt="Besnik" />
-
+            <a href="#"><img src="./assets/img/bensik.svg" alt="Besnik" /></a>
             <!-- navigation -->
             <ul>
-              <li><a href="#!">Home</a></li>
-              <li><a href="#!">Features</a></li>
-              <li><a href="#!">Services</a></li>
-              <li><a href="#!">Resources</a></li>
-              <li><a href="#!">Contact</a></li>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#features">Features</a></li>
+              <li><a href="#resources">Resources</a></li>
+              <li><a href="#contact">Contact</a></li>
             </ul>
-
             <!-- action -->
             <div class="action">
               <a href="#!" class="action-link">Sign in</a>
               <a href="#!" class="btn action-btn">Sign up</a>
             </div>
           </div>
+        </div>
+      </header>
+      <!-- Header -->
+      <header class="header">
+        <div class="content">
           <div class="hero">
             <div class="infor">
               <p class="sub-title">Welcome to Besnik Agency</p>
@@ -57,6 +66,7 @@ you'll love to live."
           </div>
         </div>
       </header>
+        <main id="home">
       <div class="clients">
         <div class="content">
           <div class="row">
@@ -82,7 +92,7 @@ you'll love to live."
           </div>
         </div>
       </div>
-      <div class="guides">
+      <div class="guides" id="services">
         <div class="content">
           <h2 class="sub-title">How it works?</h2>
           <p class="desc">
@@ -133,7 +143,7 @@ you'll love to live."
           <a href="#!" class="btn">Sell Full Guidelines</a>
         </div>
       </div>
-      <div class="featured">
+      <div class="featured" id="features">
         <div class="content">
           <header>
             <h2 class="sub-title">Featured Properties</h2>
@@ -168,9 +178,8 @@ you'll love to live."
                     <span class="label">2000 Sqft</span>
                   </div>
                 </div>
-                            </div>
               </a>
-
+            </div>
             <!-- Featured item 2 -->
             <div class="item">
               <a href="#!">
@@ -191,8 +200,8 @@ you'll love to live."
                     <span class="label">2000 Sqft</span>
                   </div>
                 </div>
-                            </div>
               </a>
+            </div>
 
             <!-- Featured item 3 -->
             <div class="item">
@@ -220,182 +229,190 @@ you'll love to live."
         </div>
       </div>
       <!-- stats -->
-       <div class="stats">
+      <div class="stats" id="resources">
         <div class="content">
           <div class="row">
             <div class="img-block">
-              <img src="./assets/img/anh.jpg" alt="" class="image">
+              <img src="./assets/img/anh.jpg" alt="" class="image" />
               <div class="stats-trend">
                 <div class="row">
                   <strong class="value">40,000+</strong>
-                  <img src="./assets/img/trend.svg" alt="" class="icon">
+                  <img src="./assets/img/trend.svg" alt="" class="icon" />
                 </div>
-                <p class="desc">By avarage for 2 bedroom apments in San Francisco, CA</p>
+                <p class="desc">
+                  By avarage for 2 bedroom apments in San Francisco, CA
+                </p>
                 <div class="separate"></div>
                 <div class="avt-block">
                   <!-- 1 -->
                   <div class="avt-group">
-                    <img src="./assets/img/avt1.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
+                    <img src="./assets/img/avt1.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
                   </div>
 
                   <!-- 2 -->
 
                   <div class="avt-group">
-                    <img src="./assets/img/avt1.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt3.jpg" alt="" class="avt">
-                     <div class="avt" style="--bg-color:#1F3BB1"><span>S</span></div>
+                    <img src="./assets/img/avt1.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt3.jpg" alt="" class="avt" />
+                    <div class="avt" style="--bg-color: #1f3bb1">
+                      <span>S</span>
+                    </div>
                   </div>
 
                   <!-- 3 -->
                   <div class="avt-group">
-                   <div class="avt" style="--bg-color:#24D6D9">FJ</div>
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt5.jpg" alt="" class="avt">
+                    <div class="avt" style="--bg-color: #24d6d9">FJ</div>
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt5.jpg" alt="" class="avt" />
                   </div>
 
                   <!-- 4 -->
                   <div class="avt-group">
-                    <img src="./assets/img/avt1.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt6.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt3.jpg" alt="" class="avt">
+                    <img src="./assets/img/avt1.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt6.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt3.jpg" alt="" class="avt" />
                   </div>
 
                   <!-- 5 -->
                   <div class="avt-group">
-                    <img src="./assets/img/avt1.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
+                    <img src="./assets/img/avt1.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
                   </div>
 
                   <!-- 6 -->
                   <div class="avt-group">
-                    <img src="./assets/img/avt1.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
-               </div>
-
-               <!-- 7 -->
-                  <div class="avt-group">
-                    <img src="./assets/img/avt1.jpg" alt="" class="avt">
-                    <img src="./assets/img/avt2.jpg" alt="" class="avt">
-
+                    <img src="./assets/img/avt1.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
                   </div>
 
+                  <!-- 7 -->
+                  <div class="avt-group">
+                    <img src="./assets/img/avt1.jpg" alt="" class="avt" />
+                    <img src="./assets/img/avt2.jpg" alt="" class="avt" />
+                  </div>
                 </div>
               </div>
             </div>
             <div class="infor">
               <h2 class="sub-title">You’ve found a neighborhood you love.</h2>
-              <p class="desc">When you own a home, you’re committing to living in one location for a while. In a recent Trulia survey, we found that five out of six respondents said finding the right neighborhood </p>
+              <p class="desc">
+                When you own a home, you’re committing to living in one location
+                for a while. In a recent Trulia survey, we found that five out
+                of six respondents said finding the right neighborhood
+              </p>
             </div>
           </div>
           <div class="row row-qty">
-
-          <div class="qty-item">
-            <strong class="qty">2,500</strong>
-            <p class="qty-desc">Homes For Sale</p>
-          </div>
-          <div class="qty-item">
-            <strong class="qty">5,000+</strong>
-            <p class="qty-desc">Homes Recently Sold</p>
-          </div>
-          <div class="qty-item">
-            <strong class="qty">170+</strong>
-            <p class="qty-desc">Price Reduced</p>
-          </div>
-          </div>
-        </div>
-       </div>
-       <!-- sub -->
-        <div class="subscript">
-          <div class="content">
-            <div class="body">
-              <div class="infor">
-                <h2 class="sub-title">Subscribe to our Newsletter!</h2>
-                <p class="desc">Subscribe to our newsletter and stay updated.</p>
-                <a href="" class="btn">Subscribe</a>
-              </div>
-              <img src="./assets/img/newsletter.svg" alt="" class="image">
+            <div class="qty-item">
+              <strong class="qty">2,500</strong>
+              <p class="qty-desc">Homes For Sale</p>
+            </div>
+            <div class="qty-item">
+              <strong class="qty">5,000+</strong>
+              <p class="qty-desc">Homes Recently Sold</p>
+            </div>
+            <div class="qty-item">
+              <strong class="qty">170+</strong>
+              <p class="qty-desc">Price Reduced</p>
             </div>
           </div>
         </div>
-        <footer class="footer">
-          <div class="content">
-            <div class="row row-top">
-              <div class="column">
-                <h3 class="heading">Product</h3>
-                <ul class="list">
-                  <li class="item">
-                    <a href="">Listing</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Property</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Agents</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Blog</a>
-                  </li>
-                </ul>
-              </div>
-              <div class="column">
-                <h3 class="heading">Resources</h3>
-                <ul class="list">
-                  <li class="item">
-                    <a href="">Our Homes</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Member Stories</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Video</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Free trial</a>
-                  </li>
-                </ul>
-              </div>
-              <div class="column">
-                <h3 class="heading">Company</h3>
-                <ul class="list">
-                  <li class="item">
-                    <a href="">Patnerships</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Terms of use</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Privacy</a>
-                  </li>
-                  <li class="item">
-                    <a href="">Sitemap</a>
-                  </li>
-                </ul>
-              </div>
-              <div class="column">
-                <h3 class="heading">Get in touch</h3>
-                <p class="desc">You’ll find your next home, in any style you prefer.</p>
-                <div class="social">
-                  <a href="" class="social-link">
-                    <img src="./assets/img/fa1.svg" alt="">
-                  </a>
-                  <a href="" class="social-link">
-                    <img src="./assets/img/fa2.svg" alt="">
-                  </a>
-                  <a href="" class="social-link">
-                    <img src="./assets/img/fa3.svg" alt="">
-                  </a>
-                </div>
-              </div>
+      </div>
+      <!-- sub -->
+      <div class="subscript" id="contact">
+        <div class="content">
+          <div class="body">
+            <div class="infor">
+              <h2 class="sub-title">Subscribe to our Newsletter!</h2>
+              <p class="desc">Subscribe to our newsletter and stay updated.</p>
+              <a href="" class="btn">Subscribe</a>
             </div>
-            <div class="row row-bottom">
-              <img src="./assets/img/bensik.svg" alt="Besnik" class="logo">
-              <p class="copyright">Copyright 2020.com, All rights reserved.</p>
+            <img src="./assets/img/newsletter.svg" alt="" class="image" />
+          </div>
+        </div>
+      </div>
+      </main>
+      <footer class="footer"  id="contact">
+        <div class="content">
+          <div class="row row-top">
+            <div class="column">
+              <h3 class="heading">Product</h3>
+              <ul class="list">
+                <li class="item">
+                  <a href="">Listing</a>
+                </li>
+                <li class="item">
+                  <a href="">Property</a>
+                </li>
+                <li class="item">
+                  <a href="">Agents</a>
+                </li>
+                <li class="item">
+                  <a href="">Blog</a>
+                </li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3 class="heading">Resources</h3>
+              <ul class="list">
+                <li class="item">
+                  <a href="">Our Homes</a>
+                </li>
+                <li class="item">
+                  <a href="">Member Stories</a>
+                </li>
+                <li class="item">
+                  <a href="">Video</a>
+                </li>
+                <li class="item">
+                  <a href="">Free trial</a>
+                </li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3 class="heading">Company</h3>
+              <ul class="list">
+                <li class="item">
+                  <a href="">Patnerships</a>
+                </li>
+                <li class="item">
+                  <a href="">Terms of use</a>
+                </li>
+                <li class="item">
+                  <a href="">Privacy</a>
+                </li>
+                <li class="item">
+                  <a href="">Sitemap</a>
+                </li>
+              </ul>
+            </div>
+            <div class="column">
+              <h3 class="heading">Get in touch</h3>
+              <p class="desc">
+                You’ll find your next home, in any style you prefer.
+              </p>
+              <div class="social">
+                <a href="" class="social-link">
+                  <img src="./assets/img/fa1.svg" alt="" />
+                </a>
+                <a href="" class="social-link">
+                  <img src="./assets/img/fa2.svg" alt="" />
+                </a>
+                <a href="" class="social-link">
+                  <img src="./assets/img/fa3.svg" alt="" />
+                </a>
+              </div>
             </div>
           </div>
-        </footer>
+          <div class="row row-bottom">
+            <img src="./assets/img/bensik.svg" alt="Besnik" class="logo" />
+            <p class="copyright">Copyright 2020.com, All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
     </main>
   </body>
 </html>
